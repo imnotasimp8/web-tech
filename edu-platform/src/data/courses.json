@@ -1,0 +1,65 @@
+[
+  {
+    "id": 2,
+    "title": "Figma с нуля до профи",
+    "author": "Мария Сидорова",
+    "category": "Design",
+    "price": 1990,
+    "students": 890,
+    "description": "Освойте Figma для создания интерфейсов и прототипов",
+    "lessons": [
+      { "id": 1, "title": "Интерфейс Figma", "duration": "20 мин" },
+      { "id": 2, "title": "Автолейауты", "duration": "35 мин" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Python для анализа данных",
+    "author": "Алексей Козлов",
+    "category": "Business",
+    "price": 3490,
+    "students": 2100,
+    "description": "Pandas, NumPy, визуализация данных с нуля",
+    "lessons": [
+      { "id": 1, "title": "Установка и основы", "duration": "20 мин" },
+      { "id": 2, "title": "Работа с Pandas", "duration": "40 мин" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Веб-дизайн 2026",
+    "author": "Елена Васильева",
+    "category": "Design",
+    "price": 2490,
+    "students": 756,
+    "description": "Современные тренды в веб-дизайне",
+    "lessons": [
+      { "id": 1, "title": "Тренды 2026", "duration": "25 мин" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "JavaScript Advanced",
+    "author": "Дмитрий Соколов",
+    "category": "Development",
+    "price": 3990,
+    "students": 1543,
+    "description": "Продвинутый JavaScript: замыкания, асинхронность",
+    "lessons": [
+      { "id": 1, "title": "Замыкания", "duration": "30 мин" },
+      { "id": 2, "title": "Promises", "duration": "35 мин" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Digital Marketing",
+    "author": "Анна Морозова",
+    "category": "Marketing",
+    "price": 2790,
+    "students": 982,
+    "description": "SEO, SMM, контент-маркетинг",
+    "lessons": [
+      { "id": 1, "title": "Основы SEO", "duration": "25 мин" }
+    ]
+  }
+]
